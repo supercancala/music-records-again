@@ -29,6 +29,9 @@ This is an Ecommerce Web App for music records in different formats. It includes
 - Confirmation page after placing an order
 - Pagination for product listings
 
+## Database Schema
+<img width="1435" height="1846" alt="Music Records" src="https://github.com/user-attachments/assets/afb3cebd-8e75-4974-b684-145db5ff2e45" />
+
 ## Under construction (WIP)
 
 - How to install and Run
